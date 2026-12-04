@@ -1,0 +1,3 @@
+# Preserve the competition submission's byte-level checksum manifest on all platforms.
+challenge_cup_vision_submission/** -text
+*.png binary

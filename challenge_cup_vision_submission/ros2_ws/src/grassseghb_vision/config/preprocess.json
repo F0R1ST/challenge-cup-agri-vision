@@ -1,0 +1,8 @@
+{
+  "color_order": "RGB",
+  "geometry": "center_crop_to_model_aspect_then_resize",
+  "height": 512,
+  "width": 672,
+  "mean": [0.485, 0.456, 0.406],
+  "std": [0.229, 0.224, 0.225]
+}

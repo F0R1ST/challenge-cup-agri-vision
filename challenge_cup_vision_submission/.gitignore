@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+final_model/outputs/
+vlm_branch/outputs/
+vlm_branch/models/Qwen3-VL-2B-Instruct/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "package": "challenge_cup_vision_submission",
+  "files": 35,
+  "bytes": 567535319,
+  "file_manifest": [
+    {
+      "path": ".gitignore",
+      "bytes": 164,
+      "sha256": "53021430271db593994c47d8b6bac5999cc3f35211e884c6592ce55a71b15ad9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2065,
+      "sha256": "e71aa4be61f862093d1b9280660a43a74d6d712ba9550d796ac2577a6619b2c4"
+    },
+    {
+      "path": "final_model/README.md",
+      "bytes": 1191,
+      "sha256": "61c92469ba978a849ef34e438856c56e36e9e45d44ff4a7be07649ef8bae93b8"
+    },
+    {
+      "path": "final_model/checkpoint/SHA256SUMS.txt",
+      "bytes": 255,
+      "sha256": "f6dc18a1959bb511ab26c24d615d7a68fe7c2e5ee2963eedd845f914ff631158"
+    },
+    {
+      "path": "final_model/checkpoint/epoch29_best.pt",
+      "bytes": 567415305,
+      "sha256": "35c259ab1cfeaef8aa6544ee6e4dc2adb2307409830a26b1f6e4d8859db877dd"
+    },
+    {
+      "path": "final_model/checkpoint/epoch29_metrics.json",
+      "bytes": 1323,
+      "sha256": "1b8eb280a809429025d92a0a8eb2bc00c2c63b1724be6c81379a139ebac8c1bb"
+    },
+    {
+      "path": "final_model/checkpoint/model_manifest.json",
+      "bytes": 503,
+      "sha256": "a2ed906d1c67d83f256de8a07221539dc8fd497b02ba2370a33b17cb25e5058c"
+    },
+    {
+      "path": "final_model/infer.py",
+      "bytes": 8863,
+      "sha256": "9e0c5534c4ba046377fbf30cc6805fad12c6ec097453639950dc775c06a83c95"
+    },
+    {
+      "path": "final_model/requirements.txt",
+      "bytes": 204,
+      "sha256": "00f4a3f452c2b360753f8df590cfbc2dd3a43f8e2ec2d55247185c6ead19883c"
+    },
+    {
+      "path": "final_model/src/grassseghb/__init__.py",
+      "bytes": 244,
+      "sha256": "fbc16a94ac86a61ec8baa7dfd740a8c0cd638ed77a934f60f932bbfbcd9dace6"
+    },
+    {
+      "path": "final_model/src/grassseghb/model.py",
+      "bytes": 6369,
+      "sha256": "ec53c989ad732eef5d64b46570110a6417669f7ed21733cb8a6e2a4a62dc41e5"
+    },
+    {
+      "path": "final_model/src/grassseghb/multitask_model.py",
+      "bytes": 9492,
+      "sha256": "469981624f54e3647c8dc4e8e0acc1707f19b86c6ddf4586607d128120dab8b8"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/README.md",
+      "bytes": 1899,
+      "sha256": "a08ceaa2c0e72f198dcdad2224e321a4fecd250049915ea946aaca4cb3951374"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/config/preprocess.json",
+      "bytes": 182,
+      "sha256": "11912b7f4776a6fd509387bb26a1662f6db5c45ea4af93aabeb71fa83836a4a1"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/config/vision.yaml",
+      "bytes": 329,
+      "sha256": "61e55e30389187009476bfc7d7be887ad78b85de71b34470ec8ac0d4cbacf6f6"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/grassseghb_vision/__init__.py",
+      "bytes": 65,
+      "sha256": "30aaaa675ea0e5d177eeed39d9cd312109fb8817c8e2792ca94c586e5f78acdf"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/grassseghb_vision/runtime_core.py",
+      "bytes": 8330,
+      "sha256": "c68240ede1d7ae89f4a44a27f2514d8bf4c4513cecccc47f93fcace0198152db"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/grassseghb_vision/vision_node.py",
+      "bytes": 10891,
+      "sha256": "8c5de17f9a9dca3b2c425912f211948dfc40e09f5cff93340f22413c976abbc8"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/launch/vision.launch.py",
+      "bytes": 1826,
+      "sha256": "4ea39b1e5ad556deeb28e3469141c7ca0b52959f829f3220d2a5de2c733d471b"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/package.xml",
+      "bytes": 969,
+      "sha256": "faf53575adac534d69f115c5d7560291029e0ccb909f6f84e0f7c7e945677178"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/resource/grassseghb_vision",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/setup.cfg",
+      "bytes": 103,
+      "sha256": "fd121745fa09c19d3f8a76f669dcf8fbf9b11259a3c597bd792aab9056d0b918"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/setup.py",
+      "bytes": 845,
+      "sha256": "6fb44457f02754e302d14403c37564c7bfb21b65ab8e9034432dc8781be76ddf"
+    },
+    {
+      "path": "ros2_ws/src/grassseghb_vision/test/test_runtime_core.py",
+      "bytes": 2925,
+      "sha256": "04455f42d8078ec1125d03f59dd216cc92cef9bc702b361beeb621c6df071ab5"
+    },
+    {
+      "path": "tools/verify_package.py",
+      "bytes": 3126,
+      "sha256": "f2c93151c084d4dbf83f4a738d5b3341524f008868a162549b19134a8100b22a"
+    },
+    {
+      "path": "vlm_branch/README.md",
+      "bytes": 1450,
+      "sha256": "8c669334542b964951bceb56b58df7d9335cb46ef1492bbe510a9c776111db4d"
+    },
+    {
+      "path": "vlm_branch/analyze_image.py",
+      "bytes": 4905,
+      "sha256": "abdddfcdb56c6dd56be239bf025a39c6be0564bc7b7c1257b72d822bcb9bbbb3"
+    },
+    {
+      "path": "vlm_branch/batch_analyze.py",
+      "bytes": 3470,
+      "sha256": "391b0b253b6090873fb7a1ea537fa3237e2a4c91f0ec52a80e54e461ae9b4268"
+    },
+    {
+      "path": "vlm_branch/camera_demo.py",
+      "bytes": 18366,
+      "sha256": "8053d1c25cfbf215dee4a04a6dfa0d7ecd845658bd4b0d52cfe7e417badb2b7c"
+    },
+    {
+      "path": "vlm_branch/download_model.py",
+      "bytes": 1056,
+      "sha256": "cec971f64b37e3d802354e23045753198bdb0d3415b228ba06ae0700b880bf8e"
+    },
+    {
+      "path": "vlm_branch/models/README.md",
+      "bytes": 256,
+      "sha256": "4ea59ea0d72e217b73ee0b57a87aef652a50a78c5623eb3fa5532e80af69e1f1"
+    },
+    {
+      "path": "vlm_branch/render.py",
+      "bytes": 5962,
+      "sha256": "d7c68745a9a820c6fff58e22b68afeaa8155a05d450602bf7d2a7b991d91e686"
+    },
+    {
+      "path": "vlm_branch/requirements.txt",
+      "bytes": 203,
+      "sha256": "1fae0494373fccaf342e10d9f2888c817fdd630a7d8de745eb12fe716070b4a7"
+    },
+    {
+      "path": "vlm_branch/segmentation_runtime.py",
+      "bytes": 7753,
+      "sha256": "2381e6c713b82b273bd56f8ae72657c7aa29a7676c0b9e038d36c910ce4d3b8f"
+    },
+    {
+      "path": "vlm_branch/vlm_runtime.py",
+      "bytes": 14429,
+      "sha256": "ac5698d5e9325e1c8f6210b50bd90935dfe4a052735f5c7c9febafe5b488ba6b"
+    }
+  ]
+}

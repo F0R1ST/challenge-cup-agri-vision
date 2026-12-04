@@ -1,0 +1,13 @@
+*.pt
+*.pth
+*.onnx
+*.safetensors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+predictions/
+training/runs/
+data/
+weights/

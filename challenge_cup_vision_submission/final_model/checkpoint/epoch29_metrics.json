@@ -1,0 +1,38 @@
+{
+  "checkpoint": "epoch29_best.pt",
+  "checkpoint_epoch": 29,
+  "grass_manifest": "GrassSegHB/test",
+  "goose_manifest": "GOOSE/regression_holdout",
+  "grass_images": 641,
+  "goose_images": 1010,
+  "grass_metrics": {
+    "pixel_accuracy": 0.9825366225447009,
+    "miou": 0.9556792502268282,
+    "iou_non_mowable": 0.9346336361929152,
+    "precision_non_mowable": 0.9989377133457139,
+    "recall_non_mowable": 0.9355634971030748,
+    "f1_non_mowable": 0.9662125362734225,
+    "iou_mowable": 0.9767248642607412,
+    "precision_mowable": 0.977070651200811,
+    "recall_mowable": 0.9996377961661279,
+    "f1_mowable": 0.9882254044758205,
+    "dangerous_false_mowable_rate": 0.0644365028969252
+  },
+  "goose_metrics": {
+    "pixel_accuracy": 0.983244623390321,
+    "miou": 0.7012854033283447,
+    "iou_none": 0.9827952596223605,
+    "precision_none": 0.989575145820213,
+    "recall_none": 0.9930770132325818,
+    "f1_none": 0.9913229869326416,
+    "iou_snow": 0.49686692428658435,
+    "precision_snow": 0.850076533615919,
+    "recall_snow": 0.5445891462342962,
+    "f1_snow": 0.663875881315761,
+    "iou_fallen_leaves": 0.6241940260760895,
+    "precision_fallen_leaves": 0.7993088473246766,
+    "recall_fallen_leaves": 0.7402006149464371,
+    "f1_fallen_leaves": 0.7686200245226705,
+    "target_miou": 0.5605304751813369
+  }
+}

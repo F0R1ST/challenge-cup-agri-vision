@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+opencv-python>=4.10,<5
+Pillow>=10,<13
+safetensors>=0.5,<1
+transformers>=4.50,<6
+
+# PyTorch 请按目标机器的 CPU/CUDA 环境从官方渠道安装，本文件不锁定其构建版本。

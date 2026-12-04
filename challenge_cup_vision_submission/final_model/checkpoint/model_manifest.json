@@ -1,0 +1,23 @@
+{
+  "release": "epoch29_teacher",
+  "task": "lawn_snow_leaves_multitask",
+  "global_epoch": 29,
+  "architecture": "segformer_b3_dual_head",
+  "input_size": [
+    512,
+    672
+  ],
+  "checkpoint_sha256": "35c259ab1cfeaef8aa6544ee6e4dc2adb2307409830a26b1f6e4d8859db877dd",
+  "outputs": {
+    "lawn": [
+      "non_mowable",
+      "mowable"
+    ],
+    "cover": [
+      "none",
+      "snow",
+      "fallen_leaves"
+    ]
+  },
+  "deployment_note": "Teacher checkpoint. Distil before Raspberry Pi deployment."
+}

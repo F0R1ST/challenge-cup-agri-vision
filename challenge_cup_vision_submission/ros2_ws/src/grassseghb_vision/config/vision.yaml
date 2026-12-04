@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    # model_path and preprocess_path are intentionally supplied at launch time.
+    input_topic: /camera/image_raw
+    threads: 4
+    max_rate_hz: 5.0
+    max_frame_age_ms: 500.0
+    stale_timeout_ms: 1000.0
+    min_lawn_confidence: 0.70
+    min_cover_none_confidence: 0.70
+    publish_debug_panel: false

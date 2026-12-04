@@ -1,0 +1,9 @@
+accelerate>=1.0,<2
+modelscope>=1.30,<2
+numpy>=1.26,<3
+opencv-python>=4.10,<5
+pillow>=10,<13
+safetensors>=0.4,<1
+transformers>=4.57,<6
+
+# PyTorch 请按目标机器的 CUDA 环境从官方渠道安装。
